@@ -25,7 +25,7 @@ $ git clone \
   --config receive.fsckobjects=false \
   --config fetch.fsckobjects=false \
   https://github.com/github/hub.git
-$ cd hub && make install prefix=/usr/local
+$ cd hub && make install prefix=/usr/local && cd ..
 
 $ git config --global hub.protocol https
 $ git config --global user.name rusdevops
