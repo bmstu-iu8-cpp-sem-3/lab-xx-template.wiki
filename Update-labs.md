@@ -19,7 +19,7 @@ $ gh configure
 # Do you want gitsome to track your news feed? [Y/n]: n
 
 # install hub
-$ apk add gruff util-linux
+$ apk add groff util-linux
 $ git clone \
   --config transfer.fsckobjects=false \
   --config receive.fsckobjects=false \
