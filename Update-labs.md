@@ -30,6 +30,7 @@ $ cd hub && make install prefix=/usr/local
 $ git config --global hub.protocol https
 $ git config --global user.name rusdevops
 $ git config --global user.email rusdevops@gmail.com
+$ git config --global credential.helper store
 
 # install gmr
 $ npm install -g git-run
