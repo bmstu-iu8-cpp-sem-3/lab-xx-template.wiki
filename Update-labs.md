@@ -26,7 +26,10 @@ $ git clone \
   --config fetch.fsckobjects=false \
   https://github.com/github/hub.git
 $ cd hub && make install prefix=/usr/local
+
 $ git config --global hub.protocol https
+$ git config --global user.name rusdevops
+$ git config --global user.email rusdevops@gmail.com
 
 # install gmr
 $ npm install -g git-run
