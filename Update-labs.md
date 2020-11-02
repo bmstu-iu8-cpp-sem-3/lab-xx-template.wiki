@@ -37,6 +37,7 @@ $ npm install -g git-run
 $ ln -s `npm bin -g`/gr `npm bin -g`/gmr
 
 $ gh search-repos "org:${GITHUB_ORG} in:name lab" | grep lab | awk '{ print $2 }' | xargs -n 1 hub clone
+# hub api -X GET /user/repos | jq -r '.[] .full_name' | grep ${GITHUB_ORG} | grep lab | grep -v xx | xargs -n 1 hub clone
 $ find . -type d -name "lab*" | grep -v "template" | xargs gmr +@${GITHUB_ORG}
 
 $ gmr @${GITHUB_ORG} status
